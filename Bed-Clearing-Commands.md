@@ -8,45 +8,45 @@ To have them go the other way(i.e. with the x and y axis flipped) just switch th
 ![](https://raw.githubusercontent.com/Zinc-OS/continuousprint/master/document_2.png)
 
 > M17 ;enable steppers
-M91 ; Set relative for lift_
-G0 Z10 ; lift z by 10_
-G90 ;back to absolute positioning_
-M190 R50 ; set bed to 25 for cooldown_
-G0 X0 Y200;_
-G0 Z0.3;_
-G0 Y0;_
-G0 Y200;_
-G0 X100;_
-G0 Y0;_
-G0 Y200;_
-G0 X200;_
-G0 Y0;_
-G0 Y200;_
-G28 ; home_
+M91 ; Set relative for lift__
+G0 Z10 ; lift z by 10__
+G90 ;back to absolute positioning__
+M190 R50 ; set bed to 25 for cooldown__
+G0 X0 Y200;__
+G0 Z0.3;__
+G0 Y0;__
+G0 Y200;__
+G0 X100;__
+G0 Y0;__
+G0 Y200;__
+G0 X200;__
+G0 Y0;__
+G0 Y200;__
+G28 ; home_v
 
 ## Down The y axis at 10 points on the x axis:
 
-> M17 ;enable steppers_
-M91 ; Set relative for lift_
-G0 Z10 ; lift z by 10_
-G90 ;back to absolute positioning_
-M190 R50 ; set bed to 25 for cooldown_
-G0 X0 Y200;_
-G0 Z0.3;_
-G0 Y0;_
-G0 Y200;_
-G0 X20;_
-G0 Y0;_
-G0 Y200;_
-G0 X40;_
-G0 Y0;_
-G0 Y200;_
-G0 X60;_
-G0 X80;_
-G0 Y0;_
-G0 Y200;_
-G0 X100;_
-G0 Y0;_
+> M17 ;enable steppers__
+M91 ; Set relative for lift__
+G0 Z10 ; lift z by 10__
+G90 ;back to absolute positioning__
+M190 R50 ; set bed to 25 for cooldown__
+G0 X0 Y200;__
+G0 Z0.3;__
+G0 Y0;__
+G0 Y200;__
+G0 X20;__
+G0 Y0;__
+G0 Y200;__
+G0 X40;__
+G0 Y0;__
+G0 Y200;__
+G0 X60;__
+G0 X80;__
+G0 Y0;__
+G0 Y200;__
+G0 X100;__
+G0 Y0;__
 G0 Y200;_
 G0 X120;_
 G0 Y0;_
