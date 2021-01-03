@@ -3,7 +3,8 @@ Here are a few, based on a printer with a 200 by 200 mm bed
 To have them go the other way(i.e. with the x and y axis flipped) just switch the x's and y's
 
 ## Down The y axis at three points on the x axis:
-
+![](https://raw.githubusercontent.com/Zinc-OS/continuousprint/master/document_2.png)
+`
 M17 ;enable steppers
 M91 ; Set relative for lift
 G0 Z10 ; lift z by 10
@@ -20,9 +21,9 @@ G0 X200;
 G0 Y0;
 G0 Y200;
 G28 ; home
-
+`
 ## Down The y axis at 10 points on the x axis:
-
+`
 M17 ;enable steppers
 M91 ; Set relative for lift
 G0 Z10 ; lift z by 10
@@ -64,4 +65,4 @@ G0 X200;
 G0 Y0;
 G0 Y200;
 G28 ; home
-
+`
