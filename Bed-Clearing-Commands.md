@@ -1,6 +1,6 @@
 Depending on your particular printer and setup, you are going to need particular bed clearing commands.
-Here are a few, based on a printer with a 200 by 200 mm bed
-To have them go the other way(i.e. with the x and y axis flipped) just switch the x's and y's
+Here are a few, based on a printer with a 200 by 200 mm bed.
+If you want them to go the other way(i.e. with the x and y axis flipped) just switch the x's and y's
 
 ***
 
