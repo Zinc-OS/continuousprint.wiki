@@ -11,7 +11,7 @@ If you want them to go the other way(i.e. with the x and y axis flipped) just sw
 M91 ; Set relative for lift__
 G0 Z10 ; lift z by 10__
 G90 ;back to absolute positioning__
-M190 R50 ; set bed to 25 for cooldown__
+M190 R25 ; set bed to 25 for cooldown__
 G0 X0 Y200;
 G0 Z0.3;
 G0 Y0;
@@ -30,7 +30,7 @@ G28 ; home
 M91 ; Set relative for lift
 G0 Z10 ; lift z by 10
 G90 ;back to absolute positioning
-M190 R50 ; set bed to 25 for cooldown
+M190 R25 ; set bed to 25 for cooldown
 G0 X0 Y200;
 G0 Z0.3;
 G0 Y0;
