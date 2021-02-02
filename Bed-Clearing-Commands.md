@@ -7,7 +7,7 @@ If you want them to go the other way(i.e. with the x and y axis flipped) just sw
 ## Down The y axis at three points on the x axis:
 ![](https://raw.githubusercontent.com/Zinc-OS/continuousprint/master/document_2.png)
 
-> M17 ;enable steppers
+``` M17 ;enable steppers
 M91 ; Set relative for lift__
 G0 Z10 ; lift z by 10__
 G90 ;back to absolute positioning__
@@ -23,10 +23,10 @@ G0 X200;
 G0 Y0;
 G0 Y200;
 G28 ; home
-
+```
 ## Down The y axis at 10 points on the x axis:
 
-> M17 ;enable steppers
+``` M17 ;enable steppers
 M91 ; Set relative for lift
 G0 Z10 ; lift z by 10
 G90 ;back to absolute positioning
@@ -67,4 +67,4 @@ G0 X200;
 G0 Y0;
 G0 Y200;
 G28 ; home
-`
+```
