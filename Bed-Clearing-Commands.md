@@ -3,7 +3,7 @@ Here are a few, based on a printer with a 200 by 200 mm bed.
 If you want them to go the other way(i.e. with the x and y axis flipped) just switch the x's and y's
 
 ***
-#The simplest possible script looks like this:
+#a simple bed clearing script
 ```
 M17 ;enable steppers
 nM91 ; Set relative for lift
