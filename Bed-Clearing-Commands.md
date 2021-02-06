@@ -1,9 +1,5 @@
 Depending on your particular printer and setup, you are going to need particular bed clearing commands.
-Here are a few, based on a printer with a 200 by 200 mm bed.
-If you want them to go the other way(i.e. with the x and y axis flipped) just switch the x's and y's
-
-***
-#a simple bed clearing script
+a simple bed clearing script
 ```
 M17 ;enable steppers
 nM91 ; Set relative for lift
@@ -18,6 +14,11 @@ nG0 Y0 ;wipe forward
 nG0 Y[MAX Y] ;wipe aft
 nG28 ; home
 ```
+Here are a few more, based on a printer with a 200 by 200 mm bed.
+If you want them to go the other way(i.e. with the x and y axis flipped) just switch the x's and y's
+
+***
+
 
 ## Down The y axis at three points on the x axis:
 ![](https://raw.githubusercontent.com/Zinc-OS/continuousprint/master/document_2.png)
