@@ -6,6 +6,7 @@ nM91 ; Set relative for lift
 nG0 Z10 ; lift z by 10
 nG90 ;back to absolute positioning
 nM190 R[TEMPERATURE AT WHICH PRINTS COME OFF THE BED] ; set bed to 25 for cooldown
+nM190 R[TEMPERATURE AT WHICH PRINTS COME OFF THE BED PLUS  5 or TEN] ;verify temp below threshold
 nG0 X[MAX X] Y[MAX Y] ;move to back corner
 nG0 X[HALF OF MAX X] Y[MAX Y] ;move to mid bed aft
 nG0 Z1v ;come down to 1MM from bed
