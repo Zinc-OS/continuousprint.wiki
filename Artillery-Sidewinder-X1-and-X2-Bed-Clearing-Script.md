@@ -1,5 +1,6 @@
 # Clear Bed from the Back
 This script clears the bed from front -> back. Meaning the part will be ejected from the back of the printer.
+I created this "Bed Dozer" to help in reaching smaller pieces: https://thangs.com/willindiana/Sidewinder%20X1%20Bed%20Clearing%20Dozer%20for%20Continous%20Printing-50099?manualModelView=true
 ```
 M17 ;enable steppers
 G91 ; sets relative positioning
