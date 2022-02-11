@@ -1,6 +1,6 @@
 # Clear Bed from the Back
 This script clears the bed from front -> back. Meaning the part will be ejected from the back of the printer.
-`
+```
 M17 ;enable steppers
 G91 ; sets relative positioning
 G1  Z5 F3000 ; Move Z Up just a little 
@@ -13,4 +13,4 @@ G0 Z1 F3000 ; Move Z just a bit higher to not drag head
 G90 ; Set Absolute movements
 G0 Y245 F3000 ; Sweep Y
 G28 ; home
-`
+```
